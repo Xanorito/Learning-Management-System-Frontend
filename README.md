@@ -2,6 +2,11 @@
 
 A collaborative web-based Learning Management System (LMS) developed as a group project. This repository contains the frontend implementation, built using React and modern JavaScript technologies.
 
+## Live Demo (Figma Mockup)
+
+[View Figma UI/UX Mockup]
+(https://www.figma.com/design/GFBVApAFWys6WEbegxTBdF/EduPool_UI_Mockup)
+
 ## Overview
 
 The Learning Management System is designed to provide a web-based interface for managing and accessing learning-related activities. The frontend focuses on creating an interactive and user-friendly experience through reusable components and structured navigation.
